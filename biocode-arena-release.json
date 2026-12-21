@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "9347bd69ecfe80665871fb4daab3e64b221b99c37447d331fa722e73b399f8d4",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.354 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T125814903022_readmapping_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-6",
+    "prompt_sha256": "a60603579f038f9a644eac2e1fa5a8e6754f36a1b79505d0c10edc341a025121",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Siskinmap"
+}
